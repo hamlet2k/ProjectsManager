@@ -58,7 +58,7 @@ function layout({ title, preheader, bodyHtml, footerNote }) {
               <p style="margin:12px 0 0;font-size:12px;line-height:1.5;color:${MUTED};">
                 <a href="${SITE}" style="color:${PRIMARY};text-decoration:underline;">Open ${BRAND}</a>
                 &nbsp;·&nbsp;
-                <a href="https://ko-fi.com/hamlet2k" style="color:${PRIMARY};text-decoration:underline;">Support on Ko-fi</a>
+                <a href="https://ko-fi.com/sphereconnect" style="color:${PRIMARY};text-decoration:underline;">Support on Ko-fi</a>
               </p>
             </td>
           </tr>
