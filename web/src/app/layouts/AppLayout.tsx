@@ -21,7 +21,7 @@ import {
 import { isScopeGitHubIntegrated } from '@/features/github/visibility'
 import { getSupabase } from '@/lib/supabase/client'
 
-const KOFI_URL = 'https://ko-fi.com/hamlet2k'
+const KOFI_URL = 'https://ko-fi.com/sphereconnect'
 
 export function AppLayout() {
   return (
